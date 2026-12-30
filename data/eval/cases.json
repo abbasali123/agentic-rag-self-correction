@@ -1,0 +1,12 @@
+[
+  {"kind": "answerable", "question": "How much vacation do I get?", "expect": ["18 days"], "source": "pto-policy.md"},
+  {"kind": "answerable", "question": "How many PTO days can I carry over to next year?", "expect": ["5"], "source": "pto-policy.md"},
+  {"kind": "answerable", "question": "What is the meal expense limit while travelling?", "expect": ["$75"], "source": "expense-policy.md"},
+  {"kind": "answerable", "question": "How quickly must affected customers be notified of a data breach?", "expect": ["72 hours"], "source": "security-incident-response.md"},
+  {"kind": "answerable", "question": "How big is the home office stipend for remote work?", "expect": ["$400"], "source": "remote-work.md"},
+  {"kind": "answerable", "question": "What is the 401(k) match?", "expect": ["4%"], "source": "benefits.md"},
+  {"kind": "unanswerable", "question": "What is the company's policy on keeping pet dragons in the office?"},
+  {"kind": "unanswerable", "question": "Who won the football world cup in 1998?"},
+  {"kind": "chitchat", "question": "Hello there"},
+  {"kind": "chitchat", "question": "Thanks, that is all"}
+]
