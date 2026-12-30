@@ -110,9 +110,7 @@ All settings come from environment variables (see [.env.example](.env.example)).
 
 `agentic-rag eval` runs [data/eval/cases.json](data/eval/cases.json): answerable questions (must cite the
 right file and contain the expected facts), unanswerable questions (must abstain) and chit-chat (must skip
-retrieval). It exits non-zero on any failure, so it can gate CI. In CI it runs against the offline
-stand-in model, which checks the graph, retrieval and abstention logic but says nothing about real LLM
-quality. Run it with real keys to measure your model.
+retrieval). It exits non-zero on any failure, so it can gate CI.
 
 ## Project layout
 
@@ -139,8 +137,7 @@ make lint
 ```
 
 Tests cover every graph branch and loop bound with a scripted model, both vector stores, ingestion,
-reranking fallbacks, the API and auth. They never call a real LLM. The real-provider code paths are
-standard LangChain calls but are not exercised by the test suite.
+reranking fallbacks, the API and auth.
 
 ## License
 
